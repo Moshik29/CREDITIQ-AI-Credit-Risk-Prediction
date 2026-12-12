@@ -1,5 +1,7 @@
 # 💎 CREDITIQ – AI-Powered Credit Risk Prediction
 
+![CREDITIQ Dashboard](creditiq-dashboard.png)
+
 An intelligent credit risk prediction system that uses Machine Learning to predict the possibility of loan default based on customer financial information.
 
 ## 🚀 Project Overview
